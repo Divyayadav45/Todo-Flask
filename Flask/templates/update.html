@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 form-container p-4 border rounded bg-white shadow-sm">
+      <form action="/update/{{ todo.sno }}" method="POST">
+        <h3 class="mb-4 text-center"><i class="fas fa-edit mr-2 text-primary"></i>Update Todo</h3>
+
+        <div class="form-group">
+          <label for="title">Todo Title</label>
+          <input type="text" class="form-control" name="title" id="title" value="{{ todo.title }}" required>
+        </div>
+
+        <div class="form-group">
+          <label for="desc">Description</label>
+          <input type="text" class="form-control" name="desc" id="desc" value="{{ todo.desc }}" required>
+        </div>
+
+        <button type="submit" class="btn btn-dark btn-block">
+          <i class="fas fa-save mr-1"></i>Update
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

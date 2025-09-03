@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 form-container p-4 border rounded bg-white shadow-sm">
+      <form action="/login" method="POST">
+        <h3 class="mb-4 text-center"><i class="fas fa-sign-in-alt mr-2 text-warning"></i>Login</h3>
+
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" class="form-control" name="username" id="username" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" class="form-control" name="password" id="password" required>
+        </div>
+
+        <button type="submit" class="btn btn-dark btn-block">
+          <i class="fas fa-sign-in-alt mr-1"></i>Login
+        </button>
+
+        <p class="text-center mt-3">
+          Don't have an account? <a href="/register" class="text-primary">Register here</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
